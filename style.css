@@ -1,0 +1,57 @@
+/*This ensures all margins, paddings and sizes you work with work within the frame of all "backgrounds" taking 
+all the space in the screen*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*This sets the family font for all elements, plus adding the link and ref to the custom font in the HTML head*/
+body {
+    font-family: roboto, sans-serif;
+}
+
+/*header*/
+.header {
+    background-color: #1F2937;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+.name {
+    font-weight: bold;
+    margin-left: 96px;
+    font-size: 24px;
+    color: #F9FAF8;
+}
+.right-menu {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+a {
+    text-decoration: none;
+    color: #E5E7EB;
+    font-size: 18px;
+}
+li {
+    list-style: none;
+    display: inline-block; /*This makes the li items display horizontally*/
+    padding: 10px;
+    margin-right: 96px;
+    justify-content: space-between;
+}
+
+/*description-container*/
+.description-container {
+    background-color: #1F2937;
+    color: #F9FAF8;
+    font-size: 48px;
+    display: flex;
+}
+.title {
+    margin-left: 96px;
+    font-weight: 900;
+}
+.short-description {
+    font-size: 18px;
+    color: #E5E7EB;
+}
