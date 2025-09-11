@@ -9,7 +9,11 @@ all the space in the screen*/
 body {
     font-family: roboto, sans-serif;
 }
-
+/*This makes all images scale down*/
+img {
+    max-width: 100%;
+    height: auto;
+  }
 /*header*/
 .header {
     background-color: #1F2937;
@@ -43,15 +47,63 @@ li {
 /*description-container*/
 .description-container {
     background-color: #1F2937;
-    color: #F9FAF8;
-    font-size: 48px;
+    height: 495px;
     display: flex;
+    padding: 2px;
+}
+.left-side-text {
+    display: flex;
+    flex-direction: column;
 }
 .title {
-    margin-left: 96px;
+    font-size: 48px;
+    color: #F9FAF8;
     font-weight: 900;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 600px;
+    margin-left: 96px;
+    margin-top: 100px;
 }
 .short-description {
     font-size: 18px;
     color: #E5E7EB;
+    display: flex;
+    justify-content: flex-start;
+    margin-left: 96px;
+    padding: 2px;
+    margin-top: 8px;
+}
+.button {
+    display: table-cell;
+    justify-content: flex-start;
+    margin-left: 96px;
+    margin-top: 24px;
+    border: none;
+    border-radius: 8px;
+    font: roboto;
+    background: #3882F6;
+    color: #F9FAF8;
+    font-weight: 500;
+    padding: 18px;
+    font-size: 24px;
+    width: 240px;
+}
+.profile-picture {
+    display: flex;
+    flex-direction: column;
+    margin-left: 96px;
+    margin-top: 70px;
+    background-color: #1F2937;
+    justify-content: space-around;
+    align-items: flex-start;
+    width: 80%;
+    height: 158px;
+}
+
+/*sections-container*/
+.sections-container {
+    font-size: 48px;
+    display: flex;
 }
